@@ -1,0 +1,10 @@
+# Gerado por push_celular_github.py
+.gradle/
+build/
+.idea/
+*.apk
+*.aab
+__pycache__/
+*.pyc
+.DS_Store
+local.properties
